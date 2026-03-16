@@ -1,0 +1,74 @@
+header{
+   background-color:chocolate;
+   color:wheat;
+   
+
+   font-family: "Saira", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: <weight>;
+   font-style: normal;
+   font-variation-settings:
+     "wdth" 100;
+ 
+ 
+   
+}
+
+main{
+   background-color: brown;
+   color: chartreuse;
+
+
+      font-family: "Saira", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: <weight>;
+      font-style: normal;
+      font-variation-settings:
+        "wdth" 100;
+    
+}
+footer{
+   background-color: orchid;
+   color: blue;
+   
+
+   font-family: "Saira", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: <weight>;
+   font-style: normal;
+   font-variation-settings:
+     "wdth" 100;
+ 
+}
+
+nav{
+  background-color: plum;
+  border-style: solid;
+  border-color: black;
+  border: 1x;
+  padding: 0px;
+  margin: 0px;
+}
+
+nav ul{
+   list-style: none;
+   margin:0;
+   padding:0;
+   overflow:hidden;
+}
+
+nav ul li{
+   float:left;
+}
+
+nav ul li a{
+   display: block;
+   color: navy;
+   text-align: center;
+   padding: 14px 16px;
+   text-decoration: none;
+}
+
+nav ul li a:hover{
+background-color: darkgreen;
+}
